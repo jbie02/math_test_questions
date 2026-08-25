@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+
+# Test browser data
+test_verify_data/
+
+# IDE
+.vscode/
+.idea/
